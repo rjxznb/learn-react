@@ -1,0 +1,14 @@
+<html>
+    <head></head>
+    <body> 
+        
+        <div id="app"> hello {{title}} </div>
+
+        <script>
+            let data = {name: "world"};
+            const text = document.getElementById('app');
+            text.textContent = text.textContent.replace('{{title}}', data.name);
+        </script>
+    </body>
+    
+</html>    
